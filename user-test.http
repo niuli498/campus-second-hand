@@ -1,0 +1,30 @@
+### 测试用户注册
+POST http://localhost:8081/api/user/register
+Content-Type: application/json
+
+{
+  "username": "测试用户001",
+  "phone": "13912345678",
+  "password": "Test123456",
+  "email": "test001@example.com",
+  "city": "北京",
+  "gender": "男"
+}
+
+### 测试正确密码登录
+POST http://localhost:8081/api/user/login
+Content-Type: application/json
+
+{
+  "phone": "13912345678",
+  "password": "Test123456"
+}
+
+### 测试错误密码登录
+POST http://localhost:8081/api/user/login
+Content-Type: application/json
+
+{
+  "phone": "13912345678",
+  "password": "Wrong123456"
+}
